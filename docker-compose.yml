@@ -1,0 +1,30 @@
+services:
+  rpl-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rpl-api
+    ports:
+      - "5200:5200"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:5200
+      - Rpl__XmlSourceUrl=https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/public-pl-report/6.0.0/overall.xml
+      - Rpl__CronSchedule=0 0 3 * * ?
+      - Rpl__RunOnStartup=true
+      - Rpl__DownloadTimeoutSeconds=300
+      - Lucene__IndexPath=/app/data/index
+    volumes:
+      - rpl-index-data:/app/data/index
+      - rpl-logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:5200/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+volumes:
+  rpl-index-data:
+  rpl-logs:

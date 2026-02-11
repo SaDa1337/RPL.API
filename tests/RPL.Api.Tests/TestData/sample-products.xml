@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<produktyLecznicze stanNaDzien="2025-01-15" xmlns="http://rejestry.ezdrowie.gov.pl/rpl/eksport-danych-v6.0.0">
+    <produktLeczniczy
+        nazwaProduktu="Paracetamol Hasco"
+        rodzajPreparatu="ludzki"
+        nazwaPowszechnieStosowana="Paracetamolum"
+        nazwaPoprzedniaProduktu=""
+        moc="500 mg"
+        nazwaPostaciFarmaceutycznej="tabletki"
+        podmiotOdpowiedzialny="Przedsi&#x119;biorstwo Produkcji Farmaceutycznej Hasco-Lek S.A."
+        typProcedury="NAR"
+        numerPozwolenia="R/1234"
+        waznoscPozwolenia="2026-12-31"
+        podstawaPrawna="art. 10 ust. 1"
+        zakazStosowaniaUZwierzat="NIE"
+        ulotka="https://rejestry.ezdrowie.gov.pl/rpl/100001/ulotka"
+        charakterystyka="https://rejestry.ezdrowie.gov.pl/rpl/100001/chpl"
+        etykietoUlotka=""
+        id="100001"
+        status="Nowy">
+        <kodyATC>
+            <kodATC>N02BE01</kodATC>
+        </kodyATC>
+        <drogiPodania>
+            <drogaPodania drogaPodaniaNazwa="doustna"/>
+        </drogiPodania>
+        <substancjeCzynne>
+            <substancjaCzynna nazwaSubstancji="Paracetamolum" iloscSubstancji="500" jednostkaMiaryIlosciSubstancji="mg"/>
+        </substancjeCzynne>
+        <opakowania>
+            <opakowanie kodGTIN="5909990123456" kategoriaDostepnosci="OTC" id="200001"/>
+        </opakowania>
+    </produktLeczniczy>
+    <produktLeczniczy
+        nazwaProduktu="Ibuprom Max"
+        rodzajPreparatu="ludzki"
+        nazwaPowszechnieStosowana="Ibuprofenum"
+        nazwaPoprzedniaProduktu="Ibuprom Forte"
+        moc="400 mg"
+        nazwaPostaciFarmaceutycznej="tabletki powlekane"
+        podmiotOdpowiedzialny="US Pharmacia Sp. z o.o."
+        typProcedury="NAR"
+        numerPozwolenia="R/5678"
+        waznoscPozwolenia="2027-06-30"
+        podstawaPrawna="art. 10 ust. 1"
+        zakazStosowaniaUZwierzat="NIE"
+        ulotka="https://rejestry.ezdrowie.gov.pl/rpl/100002/ulotka"
+        charakterystyka="https://rejestry.ezdrowie.gov.pl/rpl/100002/chpl"
+        etykietoUlotka=""
+        id="100002"
+        status="Zmodyfikowany">
+        <kodyATC>
+            <kodATC>M01AE01</kodATC>
+        </kodyATC>
+        <drogiPodania>
+            <drogaPodania drogaPodaniaNazwa="doustna"/>
+        </drogiPodania>
+        <substancjeCzynne>
+            <substancjaCzynna nazwaSubstancji="Ibuprofenum" iloscSubstancji="400" jednostkaMiaryIlosciSubstancji="mg"/>
+        </substancjeCzynne>
+        <opakowania>
+            <opakowanie kodGTIN="5909990567890" kategoriaDostepnosci="OTC" id="200002"/>
+        </opakowania>
+    </produktLeczniczy>
+    <produktLeczniczy
+        nazwaProduktu="Amoxicillinum 123 Pharma"
+        rodzajPreparatu="ludzki"
+        nazwaPowszechnieStosowana="Amoxicillinum"
+        nazwaPoprzedniaProduktu=""
+        moc="500 mg + 125 mg"
+        nazwaPostaciFarmaceutycznej="proszek do sporz&#x105;dzania zawiesiny doustnej"
+        podmiotOdpowiedzialny="123 Pharma Sp&#xF3;&#x142;ka z o.o."
+        typProcedury="MRP"
+        numerPozwolenia="EU/1/99/100"
+        waznoscPozwolenia="2025-03-15"
+        podstawaPrawna="art. 10 ust. 3"
+        zakazStosowaniaUZwierzat="NIE"
+        ulotka=""
+        charakterystyka=""
+        etykietoUlotka=""
+        id="100003"
+        status="Nowy">
+        <kodyATC>
+            <kodATC>J01CA04</kodATC>
+            <kodATC>J01CR02</kodATC>
+        </kodyATC>
+        <drogiPodania>
+            <drogaPodania drogaPodaniaNazwa="doustna"/>
+        </drogiPodania>
+        <substancjeCzynne>
+            <substancjaCzynna nazwaSubstancji="Amoxicillinum" iloscSubstancji="500" jednostkaMiaryIlosciSubstancji="mg"/>
+            <substancjaCzynna nazwaSubstancji="Acidum clavulanicum" iloscSubstancji="125" jednostkaMiaryIlosciSubstancji="mg"/>
+        </substancjeCzynne>
+        <opakowania>
+            <opakowanie kodGTIN="5909990111222" kategoriaDostepnosci="Rp" id="200003"/>
+            <opakowanie kodGTIN="5909990111333" kategoriaDostepnosci="Rp" id="200004"/>
+        </opakowania>
+    </produktLeczniczy>
+    <produktLeczniczy
+        nazwaProduktu="Apap Noc"
+        rodzajPreparatu="ludzki"
+        nazwaPowszechnieStosowana="Paracetamolum + Diphenhydraminum"
+        nazwaPoprzedniaProduktu=""
+        moc="500 mg + 25 mg"
+        nazwaPostaciFarmaceutycznej="tabletki powlekane"
+        podmiotOdpowiedzialny="US Pharmacia Sp. z o.o."
+        typProcedury="NAR"
+        numerPozwolenia="R/9012"
+        waznoscPozwolenia="2028-01-01"
+        podstawaPrawna="art. 10 ust. 1"
+        zakazStosowaniaUZwierzat="NIE"
+        ulotka=""
+        charakterystyka=""
+        etykietoUlotka=""
+        id="100004"
+        status="Nowy">
+        <substancjeCzynne>
+            <substancjaCzynna nazwaSubstancji="Paracetamolum" iloscSubstancji="500" jednostkaMiaryIlosciSubstancji="mg"/>
+            <substancjaCzynna nazwaSubstancji="Diphenhydraminum hydrochloridum" iloscSubstancji="25" jednostkaMiaryIlosciSubstancji="mg"/>
+        </substancjeCzynne>
+    </produktLeczniczy>
+    <produktLeczniczy
+        nazwaProduktu="Vetramil"
+        rodzajPreparatu="weterynaryjny"
+        nazwaPowszechnieStosowana="Miodum"
+        nazwaPoprzedniaProduktu=""
+        moc=""
+        nazwaPostaciFarmaceutycznej="&#x17C;el"
+        podmiotOdpowiedzialny="Bfactory Health Products B.V."
+        typProcedury="NAR"
+        numerPozwolenia="R/9999"
+        waznoscPozwolenia="2026-06-30"
+        podstawaPrawna="art. 10 ust. 1"
+        zakazStosowaniaUZwierzat="TAK"
+        ulotka=""
+        charakterystyka=""
+        etykietoUlotka=""
+        id="100005"
+        status="Nowy">
+        <drogiPodania>
+            <drogaPodania drogaPodaniaNazwa="na sk&#xF3;r&#x119;"/>
+        </drogiPodania>
+        <substancjeCzynne>
+            <substancjaCzynna nazwaSubstancji="Miodum" iloscSubstancji="" jednostkaMiaryIlosciSubstancji=""/>
+        </substancjeCzynne>
+    </produktLeczniczy>
+</produktyLecznicze>

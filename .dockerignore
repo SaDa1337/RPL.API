@@ -1,0 +1,17 @@
+**/.git
+**/.vs
+**/.vscode
+**/.idea
+**/bin
+**/obj
+**/out
+**/logs
+**/App_Data
+**/TestResults
+**/*.user
+**/*.suo
+**/debug.log
+**/docker-compose.override.yml
+**/.gitignore
+**/README.md
+**/CLAUDE.md
